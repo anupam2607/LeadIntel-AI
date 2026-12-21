@@ -4,7 +4,7 @@
 
 A company page can mention customers, investors and employees in the same paragraph. LeadIntel checks who a claim belongs to and preserves the text behind it. Give the CLI a domain to collect a two-sentence overview, customer segments and use cases, offerings, business mailboxes and named leaders with public profile evidence.
 
-[Company results](outputs/output.json) · [Execution report](outputs/execution_report.json) · [Architecture](docs/architecture.md) · [QA record](docs/testing.md)
+[Watch the 2:55 demo](https://anupam2607.github.io/softwarebrio-lead-enrichment-agent/) · [Company results](outputs/output.json) · [Execution report](outputs/execution_report.json) · [Architecture](docs/architecture.md) · [QA record](docs/testing.md)
 
 ## How the agent decides
 
